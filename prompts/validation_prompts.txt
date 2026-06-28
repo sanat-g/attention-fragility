@@ -1,0 +1,66 @@
+# Normal text
+The old library closed at six, but Mira stayed until five forty-five to finish copying the final paragraph.
+The train from Boston arrived late because heavy rain slowed traffic near the river crossing.
+After the meeting, Jonah put the signed contract in the green folder on the second shelf.
+The recipe called for cumin, coriander, and paprika, but the cook accidentally reached for cinnamon.
+The museum guide explained that the bronze statue was restored before the east wing reopened.
+When the battery light flashed red, the photographer swapped cameras and continued shooting.
+The professor said the exam would cover chapters three, four, and seven, but not chapter five.
+A small scratch on the lens made every bright streetlight look like a tiny starburst.
+The hikers filled their bottles at the stream before climbing the ridge at sunrise.
+Nina bookmarked the article about memory, attention, and compression for her seminar notes.
+
+# Repeated entities
+Alice gave Bob the blue notebook, then Bob gave Alice the yellow notebook, and Carol kept the red notebook.
+Jordan emailed Taylor about Morgan, but Taylor forwarded Jordan's note to Morgan before lunch.
+The dog chased the cat near the porch, while the cat watched the dog from under the porch.
+Emma told Liam that Emma's keys were beside Liam's wallet on Emma's desk.
+Paris defeated Berlin in the debate, but Berlin later congratulated Paris after the judges announced results.
+The first server mirrored the second server, and the second server mirrored the third server overnight.
+Anna asked Ben whether Clara had seen Anna's umbrella or Ben's raincoat in Clara's office.
+The red box contains the blue card, the blue box contains the green card, and the green box contains the red card.
+Dr. Chen called Dr. Patel after Dr. Rivera sent Dr. Chen the corrected figure.
+The left switch controls the right lamp, and the right switch controls the left lamp in the demo room.
+
+# Similar facts
+The capital of France is Paris. The capital of Germany is Berlin. The capital of Italy is Rome.
+Mercury is closest to the Sun, Venus is second, Earth is third, and Mars is fourth.
+The Nile is often listed as Africa's longest river, while the Amazon is often listed as South America's longest river.
+Python uses indentation for blocks, JavaScript uses braces, and YAML uses indentation for structure.
+The Pacific Ocean is larger than the Atlantic Ocean, and the Atlantic Ocean is larger than the Indian Ocean.
+Marie Curie studied radioactivity, Ada Lovelace wrote about computation, and Rosalind Franklin worked on DNA imaging.
+The heart pumps blood, the lungs exchange gases, and the kidneys filter waste.
+Tokyo is in Japan, Seoul is in South Korea, and Taipei is in Taiwan.
+Gold has symbol Au, silver has symbol Ag, and copper has symbol Cu.
+The square has four equal sides, the rectangle has four right angles, and the triangle has three sides.
+
+# Code-like prompts
+def lookup_user(user_id):\n    cache_key = f"user:{user_id}"\n    if cache_key in cache:\n        return cache[cache_key]\n    return database.fetch(user_id)
+for item in queue:\n    if item.priority > threshold:\n        urgent.append(item)\n    else:\n        normal.append(item)
+SELECT customer_id, COUNT(*) FROM orders WHERE status = 'paid' GROUP BY customer_id ORDER BY COUNT(*) DESC;
+class TokenBuffer:\n    def __init__(self):\n        self.keys = []\n        self.values = []\n    def append(self, key, value):
+try:\n    response = client.get(url, timeout=5)\nexcept TimeoutError:\n    response = None
+const scores = tokens.map((token) => attention(query, token.key));\nconst best = scores.sort((a, b) => b.value - a.value)[0];
+if margin < epsilon:\n    fragile_events.append((layer, head, position, margin))
+UPDATE inventory SET quantity = quantity - 1 WHERE sku = 'blue-mug' AND quantity > 0;
+while pointer < len(buffer):\n    token = buffer[pointer]\n    pointer += 1
+result = softmax(torch.matmul(query, keys.transpose(-1, -2)) / math.sqrt(head_dim))
+
+# Retrieval-style prompts
+Context: The passcode for the north door is 4812. The passcode for the south door is 9137. Question: What is the passcode for the north door?
+Context: Liam placed the invoice in drawer C. Nora placed the receipt in drawer A. Omar placed the checklist in drawer B. Question: Where is the invoice?
+Context: Project Atlas uses the blue API key. Project Beacon uses the green API key. Project Comet uses the orange API key. Question: Which project uses the green API key?
+Context: The meeting with Finance is Tuesday at 9. The meeting with Legal is Wednesday at 11. The meeting with Design is Friday at 2. Question: When is Legal?
+Context: Patient A received 5 mg. Patient B received 10 mg. Patient C received 2 mg. Question: Which patient received 10 mg?
+Context: The backup file is named delta.tar. The log file is named echo.log. The config file is named gamma.yaml. Question: What is the config file named?
+Context: Shelf one holds copper samples. Shelf two holds nickel samples. Shelf three holds zinc samples. Question: Which shelf holds nickel samples?
+Context: Room 101 has the projector. Room 102 has the microphone. Room 103 has the camera. Question: Which room has the camera?
+Context: The red ticket belongs to Maya. The blue ticket belongs to Theo. The green ticket belongs to Iris. Question: Who has the blue ticket?
+Context: In batch seven, the checksum is A19F. In batch eight, the checksum is B42C. In batch nine, the checksum is C88D. Question: What is the checksum for batch eight?
+
+# Longer retrieval-style prompts
+Record 1 says the orchid sample was frozen on Monday. Record 2 says the basil sample was dried on Tuesday. Record 3 says the mint sample was heated on Wednesday. Record 4 says the thyme sample was cooled on Thursday. Which sample was dried?
+The travel log lists Gate A for flight 203, Gate B for flight 417, Gate C for flight 612, and Gate D for flight 899. A passenger on flight 612 should go to which gate?
+In the audit notes, vendor Aria submitted form X12, vendor Brio submitted form Q44, vendor Canto submitted form M31, and vendor Dax submitted form R08. Which form did Brio submit?
+The warehouse map says bin 14 contains adapters, bin 15 contains cables, bin 16 contains sensors, and bin 17 contains brackets. Which bin contains sensors?
+During the trial, sample alpha turned blue, sample beta turned green, sample gamma turned yellow, and sample delta turned red. Which sample turned yellow?

@@ -1,0 +1,14 @@
+model_name: Qwen/Qwen2.5-0.5B-Instruct
+fallback_model_name: Qwen/Qwen2.5-0.5B
+max_length: 128
+bits: [8, 4, 3, 2]
+top_k: 5
+margin_quantiles: 5
+output_csv: outputs/data/real_qkv_metrics.csv
+figure_dir: outputs/figures
+prompts:
+  - "The capital of France is Paris. The capital of Germany is Berlin. The capital of Italy is"
+  - "Alice put the key under the blue notebook before leaving the room. When she came back, the key was"
+  - "In transformer attention, two tokens can receive nearly identical scores, so a small perturbation may"
+  - "The patient took aspirin after breakfast. Later that day, the doctor asked what medicine the patient took:"
+

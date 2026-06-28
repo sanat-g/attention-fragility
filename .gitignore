@@ -1,0 +1,48 @@
+# Local environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Python/cache artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Local/archive workspace
+hidden/
+.agents/
+.codex/
+
+# Hugging Face / model caches if created locally
+.cache/
+models/
+checkpoints/
+
+# Generated outputs: ignore everything by default
+outputs/*
+
+# Keep the final public artifact tree
+!outputs/final/
+!outputs/final/**
+
+# Keep placeholder files for empty final folders
+!outputs/final/data/.gitkeep
+!outputs/final/figures/.gitkeep
+!outputs/final/report/.gitkeep
+
+# Ignore matplotlib/font caches anywhere under outputs
+outputs/.mplconfig/
